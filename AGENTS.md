@@ -57,6 +57,6 @@ Do not edit `schema/`, `SPECIFICATION.md`, or `MODEL.md`.
 
 **Contribution identity.** All commits to this repository must be
 authored and committed as **Podwarack**
-(`328382584+podwarack@users.noreply.github.com`); never as Mat. Do not
+(`328382584+podwarack@users.noreply.github.com`). Do not
 add AI-attribution trailers (for example `Co-authored-by: Cursor`) and
 do not bypass the git hooks (`--no-verify`).
